@@ -18,7 +18,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className={geist.className}>
         <CartProvider>
           <Navbar />
-          <main>{children}</main>
+          <main className="pt-20">{children}</main>
         </CartProvider>
       </body>
     </html>
